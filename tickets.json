@@ -3,12 +3,12 @@
   "shop": {
     "name": "I Cell",
     "address": "Candi Sendang Sari Banjaran",
-    "phone": "6288975575587",
-    "phoneDisplay": "088975575587",
+    "phone": "6288975505587",
+    "phoneDisplay": "088975505587",
     "operatingHours": "Senin - Sabtu: 09.00 - 21.00 WIB\nMinggu & Tanggal Merah: 10.00 - 17.00 WIB",
     "warrantyPolicy": "Garansi servis & sparepart berlaku 7 - 30 hari sesuai nota (tidak berlaku untuk kerusakan akibat jatuh, tertindih, atau terkena cairan).",
     "telegramBot": "iCell_jpr_bot",
-    "generatedAt": 1796915591453
+    "generatedAt": 1796917089551
   },
   "tickets": [
     {
